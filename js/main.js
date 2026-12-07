@@ -1,11 +1,7 @@
 /* ===== EDIT THIS SECTION: your content lives here ===== */
 const SUBJECTS = [
   { name: "C Programming", link: "subjects/c-programming/index.html" },
-  { name: "Java Programming", link: "subjects/java/index.html" },
-  { name: "Database Management Systems (DBMS)", link: "subjects/dbms/index.html" },
   { name: "Software Engineering", link: "subjects/software-engineering/index.html" },
-  { name: "Data Mining", link: "subjects/data-mining/index.html" },
-  { name: "Python Programming", link: "subjects/python/index.html" }
 ];
 const ANNOUNCEMENTS = [
   { date: "2026-12-07", text: "Welcome to the new academic portal. [Replace with your first announcement.]" },
