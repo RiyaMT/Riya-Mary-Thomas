@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Academic Portal | [Enter faculty name]</title>
+<meta name="description" content="Subject notes, assignments, lab programs and question papers for students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">[Enter faculty name]<span>Academic Portal</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="subjects.html">Subjects</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="resources.html">Resources</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Welcome to My Academic Portal</h1>
+        <p class="lead">Notes, presentations, lab programs, assignments and question papers for every subject I teach, in one place.</p>
+        <dl class="facts">
+          <div><dt>Faculty</dt><dd>[Enter faculty name]</dd></div>
+          <div><dt>Designation</dt><dd>Assistant Professor</dd></div>
+          <div><dt>Department</dt><dd>Computer Science and Engineering</dd></div>
+          <div><dt>College</dt><dd>[Enter college name]</dd></div>
+          <div><dt>Academic year</dt><dd>[Enter academic year]</dd></div>
+        </dl>
+        <p class="welcome">[Write a short welcome message for your students here.]</p>
+      </div>
+      <figure class="photo">
+        <img src="images/profile.svg" width="320" height="400" alt="Profile photograph of the faculty member (replace images/profile.svg with your photo)">
+      </figure>
+    </div>
+  </section>
+
+  <section class="wrap block" aria-labelledby="quick">
+    <h2 id="quick">Find what you need</h2>
+    <div class="cards">
+      <a class="card" href="subjects.html"><h3>Subjects</h3><p>Syllabus, outcomes and unit-wise content.</p></a>
+      <a class="card" href="resources.html#notes"><h3>Notes</h3><p>PDF notes and presentations by unit.</p></a>
+      <a class="card" href="assignments.html"><h3>Assignments</h3><p>Questions, due dates and submission links.</p></a>
+      <a class="card" href="resources.html#lab"><h3>Lab Materials</h3><p>Lab programs and sample outputs.</p></a>
+      <a class="card" href="resources.html#papers"><h3>Question Papers</h3><p>Previous papers and question banks.</p></a>
+      <a class="card" href="projects.html"><h3>Projects</h3><p>Mini projects, events and achievements.</p></a>
+    </div>
+  </section>
+
+  <section class="wrap block two" >
+    <div aria-labelledby="subj">
+      <h2 id="subj">Subjects I handle</h2>
+      <ul class="subject-list" id="subject-list"></ul>
+    </div>
+    <div aria-labelledby="news">
+      <h2 id="news">Latest updates</h2>
+      <ol class="news" id="news-list"></ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>[Enter faculty name], Assistant Professor, Department of Computer Science and Engineering, [Enter college name]</p>
+    <p><a href="[Enter college website URL]">College website</a> &middot; <a href="contact.html">Contact</a></p>
+    <p class="small">This site does not store student records, marks or personal data.</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
