@@ -124,3 +124,8 @@ main > p {
     font-weight: bold;
     margin: 10px 0;
 }
+.module-icon {
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: #006400;
+}
