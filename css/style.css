@@ -129,3 +129,18 @@ main > p {
     margin-bottom: 12px;
     color: #006400;
 }
+.module-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.module-heading .module-icon {
+    font-size: 32px;
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.module-heading h3 {
+    margin: 0;
+}
