@@ -144,3 +144,18 @@ main > p {
 .module-heading h3 {
     margin: 0;
 }
+.module-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.module-heading .module-icon {
+    font-size: 32px;
+    flex-shrink: 0;
+}
+
+.module-heading h3 {
+    margin: 0;
+}
