@@ -159,3 +159,14 @@ main > p {
 .module-heading h3 {
     margin: 0;
 }
+.subject-heading {
+    display: block;
+    background: #10233f;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0 auto 20px;
+}
