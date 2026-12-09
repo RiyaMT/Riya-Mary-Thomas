@@ -88,3 +88,21 @@ main > p {
   border-radius: 5px;
   cursor: pointer;
 }
+/* Module cards */
+.cards .card {
+    background-color: #E3F2FD;
+    color: #1B2A41;
+    border: 1px solid #BBDEFB;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+/* Open Module button */
+.cards .card button {
+    background-color: #1565C0;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
