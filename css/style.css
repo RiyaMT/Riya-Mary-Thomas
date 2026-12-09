@@ -116,12 +116,11 @@ main > p {
     margin: 8px 0;
 }
 .co-box {
-    display: inline-block !important;
-    background-color: #d9f2df !important;
-    color: #176b35 !important;
-    padding: 8px 16px !important;
-    border: 1px solid #176b35;
-    border-radius: 6px;
+    display: inline-block;
+    background-color: #006400 !important;
+    color: #ffffff !important;
+    padding: 8px 16px;
+    border-radius: 5px;
     font-weight: bold;
     margin: 10px 0;
 }
