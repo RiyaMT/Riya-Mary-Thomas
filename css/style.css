@@ -177,3 +177,11 @@ main > p {
   padding: 20px;
   box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
+.back-link {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.back-link:hover {
+    color: #ffffff !important;
+}
