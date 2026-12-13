@@ -210,3 +210,9 @@ main > p {
 .module-actions a {
     margin-left: auto;
 }
+.netflix-logo {
+    width: 110px;
+    height: 110px;
+    object-fit: contain;
+    display: block;
+}
