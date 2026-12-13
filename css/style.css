@@ -185,3 +185,13 @@ main > p {
 .back-link:hover {
     color: #ffffff !important;
 }
+/* Align CO box and Open Module button horizontally */
+.card .co-box {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+
+.card a button {
+    vertical-align: middle;
+}
