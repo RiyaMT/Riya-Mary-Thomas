@@ -6,6 +6,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Software Engineering | Riya Mary Thomas</title>
 <link rel="stylesheet" href="css/style.css">
+
+<style>
+/* Align CO labels left and module buttons right */
+.module-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.module-actions .co-box {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.module-actions a {
+    margin-left: auto;
+}
+
+.module-actions button {
+    margin: 0;
+}
+
+/* Course material cards */
+.course-materials .card {
+    min-height: 140px;
+}
+
+.course-materials .card p {
+    margin: 8px 0;
+}
+</style>
+
 </head>
 
 <body>
@@ -13,10 +47,11 @@
 <header class="site-header">
     <div class="wrap bar">
         <a class="brand" href="index.html">RIYA MARY THOMAS</a>
-     <a href="subjects.html"
-   style="color: white !important; text-decoration: none;">
-    Back to Subjects
-</a>
+
+        <a href="subjects.html"
+           style="color:white !important; text-decoration:none;">
+            Back to Subjects
+        </a>
     </div>
 </header>
 
@@ -27,14 +62,18 @@
 <p style="text-align:center;">
 Module-wise Lecture Notes and Study Materials
 </p>
-<!-- COURSE SYLLABUS -->
+
+
+<!-- COURSE SYLLABUS AND OTHER MATERIALS -->
+
 <h2>Course Syllabus</h2>
 
-<div class="cards">
+<div class="cards course-materials">
 
     <div class="card">
         <h3>📘 Software Engineering – Syllabus</h3>
         <p>B.Tech 2025 – Semester S4</p>
+
         <a href="Software-Engineering/Syllabus.pdf" target="_blank">
             <button type="button">View Syllabus</button>
         </a>
@@ -58,127 +97,207 @@ Module-wise Lecture Notes and Study Materials
 
 </div>
 
-<!-- MODULES -->
+
+<!-- MODULE-WISE STUDY MATERIALS -->
+
 <h2>Module-wise Study Materials</h2>
 
 <div class="cards">
 
+
+    <!-- MODULE 1 -->
+
     <div class="card">
+
         <h3>MODULE 1</h3>
+
         <div class="module-heading">
             <span class="module-icon">⚙️</span>
             <h3>Introduction to Software Engineering and Process Models</h3>
         </div>
-        <p>Case Study: SRS for College Library Management Software</p>
-       <div class="module-actions">
 
-    <div class="co-box">CO1</div>
+        <p>Requirement Engineering, SRS Document.</p>
 
-    <a href="Software-Engineering/MODULE_1.pdf" target="_blank">
-        <button type="button">Open Module 1</button>
-    </a>
+        <p>
+            Case Study: SRS for College Library Management Software
+        </p>
 
-</div>
+        <div class="module-actions">
+
+            <div class="co-box">CO1</div>
+
+            <a href="Software-Engineering/MODULE_1.pdf" target="_blank">
+                <button type="button">Open Module 1</button>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- MODULE 2 -->
 
     <div class="card">
+
         <h3>MODULE 2</h3>
+
         <div class="module-heading">
             <span class="module-icon">🎨</span>
             <h3>Software Design and Design Patterns</h3>
         </div>
-              <p>Case Studies: Ariane Launch Failure, Voice Mail System and ATM</p>
-        <div class="co-box">CO2</div>
+
+        <p>Object Oriented Software Design</p>
+
         <p>
+            Case Studies: Ariane Launch Failure, Voice Mail System and ATM
+        </p>
+
+        <div class="module-actions">
+
+            <div class="co-box">CO2</div>
+
             <a href="Software-Engineering/Module2.pdf" target="_blank">
                 <button type="button">Open Module 2</button>
             </a>
-        </p>
+
+        </div>
+
     </div>
 
+
+    <!-- MODULE 3 -->
+
     <div class="card">
+
         <h3>MODULE 3</h3>
+
         <div class="module-heading">
             <span class="module-icon">🧪</span>
             <h3>Coding, Testing and Maintenance</h3>
         </div>
-               <p>Case Study: Netflix</p>
-        <div class="co-box">CO3</div>
+
         <p>
+            DevOps, Code Management, CI/CD/CD and Software Maintenance.
+        </p>
+
+        <p>Case Study: Netflix</p>
+
+        <div class="module-actions">
+
+            <div class="co-box">CO3</div>
+
             <a href="Software-Engineering/Module3.pdf" target="_blank">
                 <button type="button">Open Module 3</button>
             </a>
-        </p>
+
+        </div>
+
     </div>
 
+
+    <!-- MODULE 4 -->
+
     <div class="card">
+
         <h3>MODULE 4</h3>
+
         <div class="module-heading">
             <span class="module-icon">📊</span>
             <h3>Software Project Management</h3>
         </div>
-        <div class="co-box">CO4</div>
+
         <p>
+            Risk Management, Project Planning, Staffing,
+            Organizational Structures and Gantt Chart.
+        </p>
+
+        <p>Cloud-based Software</p>
+
+        <div class="module-actions">
+
+            <div class="co-box">CO4</div>
+
             <a href="Software-Engineering/Module4.pdf" target="_blank">
                 <button type="button">Open Module 4</button>
             </a>
-        </p>
+
+        </div>
+
     </div>
 
 </div>
 
+
 <!-- ASSIGNMENTS -->
+
 <h2>Assignments</h2>
 
 <div class="cards">
 
     <div class="card">
+
         <h3>📝 Assignment 1 – SRS Document Preparation</h3>
+
         <p>Maximum Marks: 15</p>
+
         <a href="Software-Engineering/Assignments/Assignment_1.pdf"
            target="_blank">
             <button type="button">View Assignment</button>
         </a>
+
     </div>
 
+
     <div class="card">
+
         <h3>📤 Assignment Submission</h3>
+
         <p>Submit your assignment PDF here.</p>
+
         <a href="https://docs.google.com/forms/d/e/1FAIpQLScboek_hdQMxO6BtTEdKu8nEjUKybUW3Xz9MCUrfjc6bfduVA/viewform?usp=publish-editor"
            target="_blank">
             <button type="button">Submit Assignment</button>
         </a>
+
     </div>
 
 </div>
+
+
+<!-- RECOMMENDED TEXTBOOKS -->
 
 <h2>📚 Recommended Text Books</h2>
 
 <div class="cards">
 
-<div class="card">
-<h3>📘 Software Engineering: A Practitioner's Approach</h3>
-<p><b>Author:</b> Roger S. Pressman</p>
-<p><b>Publisher:</b> McGraw-Hill International</p>
-<p><b>Edition:</b> 8/e, 2014</p>
+    <div class="card">
+        <h3>📘 Software Engineering: A Practitioner's Approach</h3>
+        <p><b>Author:</b> Roger S. Pressman</p>
+        <p><b>Publisher:</b> McGraw-Hill International</p>
+        <p><b>Edition:</b> 8/e, 2014</p>
+    </div>
+
+
+    <div class="card">
+        <h3>📗 Software Engineering</h3>
+        <p><b>Author:</b> Ian Sommerville</p>
+        <p><b>Publisher:</b> Addison-Wesley</p>
+        <p><b>Edition:</b> 10/e, 2015</p>
+    </div>
+
+
+    <div class="card">
+        <h3>📙 Design Patterns: Elements of Reusable Object-Oriented Software</h3>
+        <p><b>Authors:</b> Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides</p>
+        <p><b>Publisher:</b> Pearson Education / Addison-Wesley</p>
+        <p><b>Edition:</b> 1/e, 2009</p>
+    </div>
+
 </div>
 
-<div class="card">
-<h3>📗 Software Engineering</h3>
-<p><b>Author:</b> Ian Sommerville</p>
-<p><b>Publisher:</b> Addison-Wesley</p>
-<p><b>Edition:</b> 10/e, 2015</p>
-</div>
-
-<div class="card">
-<h3>📙 Design Patterns: Elements of Reusable Object-Oriented Software</h3>
-<p><b>Authors:</b> Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides</p>
-<p><b>Publisher:</b> Pearson Education / Addison-Wesley</p>
-<p><b>Edition:</b> 1/e, 2009</p>
-</div>
-
-</div>
 
 <!-- VIDEO RESOURCES -->
+
 <h2>Video Links (NPTEL, SWAYAM…)</h2>
 
 <div class="cards">
@@ -186,33 +305,40 @@ Module-wise Lecture Notes and Study Materials
     <div class="card">
         <h3>MODULE 1 – Video Lecture</h3>
         <p>Software Engineering and Process Models</p>
+
         <a href="https://www.youtube.com/watch?v=Z6f9ckEElsU"
            target="_blank">
             <button type="button">Watch Video</button>
         </a>
     </div>
 
+
     <div class="card">
         <h3>MODULE 2 – Video Lecture</h3>
         <p>Software Design and Design Patterns</p>
+
         <a href="https://www.youtube.com/watch?v=1xUz1fp23TQ"
            target="_blank">
             <button type="button">Watch Video</button>
         </a>
     </div>
 
+
     <div class="card">
         <h3>MODULE 3 – Video Lecture</h3>
         <p>Coding, Testing and Maintenance</p>
+
         <a href="http://digimat.in/nptel/courses/video/106105150/L01.html"
            target="_blank">
             <button type="button">Watch Video</button>
         </a>
     </div>
 
+
     <div class="card">
         <h3>MODULE 4 – Video Lecture</h3>
         <p>Software Project Management</p>
+
         <a href="https://www.youtube.com/watch?v=v7KtPLhSMkU"
            target="_blank">
             <button type="button">Watch Video</button>
@@ -221,42 +347,60 @@ Module-wise Lecture Notes and Study Materials
 
 </div>
 
+
 <!-- COURSE OUTCOMES -->
+
 <h2>Course Outcomes</h2>
 
 <div class="cards">
 
     <div class="card">
         <div class="co-box">CO1</div>
-        <p>Plan the system requirements and recommend a suitable
-        software process model.</p>
+        <p>
+            Plan the system requirements and recommend a suitable
+            software process model.
+        </p>
     </div>
+
 
     <div class="card">
         <div class="co-box">CO2</div>
-        <p>Model various software patterns based on system requirements.</p>
+        <p>
+            Model various software patterns based on system requirements.
+        </p>
     </div>
+
 
     <div class="card">
         <div class="co-box">CO3</div>
-        <p>Apply testing and maintenance strategies on the developed
-        software product to enhance quality.</p>
+        <p>
+            Apply testing and maintenance strategies on the developed
+            software product to enhance quality.
+        </p>
     </div>
+
 
     <div class="card">
         <div class="co-box">CO4</div>
-        <p>Develop a software product based on cost, schedule
-        and risk constraints.</p>
+        <p>
+            Develop a software product based on cost, schedule
+            and risk constraints.
+        </p>
     </div>
 
 </div>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer class="site-footer">
     <div class="wrap">
-        <p>Riya Mary Thomas | Assistant Professor |
-        Department of Computer Science and Engineering</p>
+        <p>
+            Riya Mary Thomas | Assistant Professor |
+            Department of Computer Science and Engineering
+        </p>
     </div>
 </footer>
 
