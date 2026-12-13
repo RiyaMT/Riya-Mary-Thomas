@@ -195,3 +195,18 @@ main > p {
 .card a button {
     vertical-align: middle;
 }
+.module-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+.module-actions .co-box {
+    margin: 0;
+}
+
+.module-actions a {
+    margin-left: auto;
+}
