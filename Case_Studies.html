@@ -61,8 +61,15 @@ body {
     border-radius: 50%;
 }
 
+.case-icon img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
 .case-content {
     flex: 1;
+    min-width: 0;
 }
 
 .module-tag {
@@ -84,6 +91,16 @@ body {
 .case-content p {
     color: #43566E;
     margin-bottom: 12px;
+}
+
+.pdf-section {
+    margin-bottom: 15px;
+}
+
+.pdf-title {
+    color: #102B59;
+    font-weight: bold;
+    margin-bottom: 8px;
 }
 
 .case-buttons {
@@ -255,29 +272,57 @@ body {
         </div>
     </div>
 
-    <!-- MODULE 3 -->
+    <!-- MODULE 3 - NETFLIX -->
     <div class="case-card">
-      <div class="case-icon">
-    <img src="images/neflix_logo.png"
-         alt="Netflix Logo"
-         class="neflix_logo">
-</div>
+
+        <div class="case-icon">
+            <img src="images/neflix_logo.png"
+                 alt="Netflix Logo">
+        </div>
+
         <div class="case-content">
             <span class="module-tag">MODULE 3</span>
             <h2>Netflix</h2>
             <p>Coding, Testing and Maintenance</p>
 
-            <div class="case-buttons">
-                <a href="Software-Engineering/Case_Study/Netflix_Case_Study.pdf"
-                   target="_blank">
-                    <button class="view-btn">👁 View PDF</button>
-                </a>
+            <!-- PDF 1 -->
+            <div class="pdf-section">
+                <div class="pdf-title">
+                    Case Study 1 – Netflix
+                </div>
 
-                <a href="Software-Engineering/Case_Study/Netflix_Case_Study.pdf"
-                   download>
-                    <button class="download-btn">⬇ Download PDF</button>
-                </a>
+                <div class="case-buttons">
+                    <a href="Software-Engineering/Case_Study/Netflix_Case_Study.pdf"
+                       target="_blank">
+                        <button class="view-btn">👁 View PDF 1</button>
+                    </a>
+
+                    <a href="Software-Engineering/Case_Study/Netflix_Case_Study.pdf"
+                       download>
+                        <button class="download-btn">⬇ Download PDF 1</button>
+                    </a>
+                </div>
             </div>
+
+            <!-- PDF 2 -->
+            <div class="pdf-section">
+                <div class="pdf-title">
+                    Case Study 2 – Netflix DevOps
+                </div>
+
+                <div class="case-buttons">
+                    <a href="Software-Engineering/Case_Study/Netflix-DevOps.pdf"
+                       target="_blank">
+                        <button class="view-btn">👁 View PDF 2</button>
+                    </a>
+
+                    <a href="Software-Engineering/Case_Study/Netflix-DevOps.pdf"
+                       download>
+                        <button class="download-btn">⬇ Download PDF 2</button>
+                    </a>
+                </div>
+            </div>
+
         </div>
     </div>
 
@@ -295,4 +340,3 @@ body {
 
 </body>
 </html>
-
