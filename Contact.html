@@ -1,1 +1,215 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Riya Mary Thomas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f7fc;
+            color: #243247;
+        }
+
+        .contact-header {
+            background: #102b50;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-header h2 {
+            margin: 0;
+            font-size: 23px;
+        }
+
+        .contact-header a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-container {
+            max-width: 950px;
+            margin: 55px auto;
+            padding: 20px;
+        }
+
+        .contact-title {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .contact-title h1 {
+            color: #102b50;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .contact-title p {
+            color: #64748b;
+            font-size: 17px;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 20px 10px;
+            border-bottom: 1px solid #e5eaf0;
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+
+        .contact-icon {
+            background: #e5f1ff;
+            color: #15569a;
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 23px;
+        }
+
+        .contact-item h3 {
+            margin: 2px 0 8px;
+            color: #102b50;
+        }
+
+        .contact-item p {
+            margin: 0;
+            color: #536477;
+            line-height: 1.7;
+        }
+
+        .contact-item a {
+            color: #1764a5;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-footer {
+            text-align: center;
+            padding: 25px;
+            background: #102b50;
+            color: white;
+            margin-top: 50px;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 600px) {
+            .contact-container {
+                margin: 25px auto;
+            }
+
+            .contact-card {
+                padding: 18px;
+            }
+
+            .contact-title h1 {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="contact-header">
+        <h2>RIYA MARY THOMAS</h2>
+        <a href="index.html">← Back to Home</a>
+    </header>
+
+    <main class="contact-container">
+
+        <div class="contact-title">
+            <h1>Contact Me</h1>
+            <p>Get in touch for academic queries and project guidance.</p>
+        </div>
+
+        <section class="contact-card">
+
+            <div class="contact-item">
+                <div class="contact-icon">👩‍🏫</div>
+                <div>
+                    <h3>Faculty Details</h3>
+                    <p>
+                        Riya Mary Thomas<br>
+                        Assistant Professor
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">✉️</div>
+                <div>
+                    <h3>Email Address</h3>
+                    <p>
+                        <a href="mailto:riyamary@vjcet.org">
+                            riyamary@vjcet.org
+                        </a>
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">🎓</div>
+                <div>
+                    <h3>Department</h3>
+                    <p>
+                        Department of Computer Science and Engineering
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-item">
+                <div class="contact-icon">🏛️</div>
+                <div>
+                    <h3>College</h3>
+                    <p>
+                        Viswajyothi College of Engineering<br>
+                        Vazhakulam, Kerala, India
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="contact-footer">
+        <strong>Riya Mary Thomas</strong><br>
+        Assistant Professor<br>
+        Department of Computer Science and Engineering<br>
+        Viswajyothi College of Engineering, Vazhakulam
+    </footer>
+
+</body>
+</html>
+
